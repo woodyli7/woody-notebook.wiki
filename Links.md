@@ -8,7 +8,7 @@
 
 [Design Priority Google Docs](https://docs.google.com/spreadsheets/d/1xo9oYUmOIw7NnwoxCRT888WmzLKbJk8ouR9Fx3JnI_s/edit#gid=0)
 
-[Mstar **Select**](http://select.morningstar.com/login.aspx?ReturnUrl=%2fhomeoverview.aspx)
+[Mstar Select](http://select.morningstar.com/login.aspx?ReturnUrl=%2fhomeoverview.aspx)
 
 #### Manager Research
 [Chart Component Testing](http://admadevwb8005:3080/)
