@@ -1,9 +1,9 @@
-**Intro**
+**Engineer**
 * [[Why Guard?]]
 * [[Guard Plugins]]
 * [[Guard alternatives]]
 
-**Installation**
+**Designer**
 
 * [[System Notifications]]
 * [[Terminal Colors on Windows]]
@@ -11,9 +11,9 @@
 * [[Which Growl library should I use]]
 * [[Efficient Filesystem Handling]]
 
-**Getting Started**
+**LifeStyle**
 
-* [[List of Guard Commands]]
+* [[Chicago Calendar]]
 * [[Command Line Options for Guard]]
 * [[List of available Guards]]
 * [[Guardfile examples]]
