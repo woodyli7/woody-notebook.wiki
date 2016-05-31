@@ -1,7 +1,7 @@
-**Engineer**
+**Technology**
 * [[Markdown Notes]]
 
-**Designer**
+**Design**
 * [[Placeholder]]
 * [Placeholder](www.placeholder.com)
 
