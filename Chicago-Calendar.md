@@ -34,4 +34,4 @@ Navy Pier Firework
 
 [EURO Schedule](http://www.uefa.com/uefaeuro/season=2016/matches/index.html#md/1)`June 10 - July 10`
 
-[ColdPlay Concert](http://www.vividseats.com/concerts/coldplay-tickets.html?regionId=57&utm_source=google&utm_medium=cpc&utm_campaign=Concerts+CD&utm_term=coldplay+chicago&vkid=9536568&gclid=Cj0KEQjw7LS6BRDo2Iz23au25OQBEiQAQa6hwLrMFm_6qmsxQN_kPNTmjZSP7AriF2VZjFxwoiH-KEoaAnDy8P8HAQ)
+[ColdPlay Concert](http://www.vividseats.com/concerts/coldplay-tickets.html?regionId=57&utm_source=google&utm_medium=cpc&utm_campaign=Concerts+CD&utm_term=coldplay+chicago&vkid=9536568&gclid=Cj0KEQjw7LS6BRDo2Iz23au25OQBEiQAQa6hwLrMFm_6qmsxQN_kPNTmjZSP7AriF2VZjFxwoiH-KEoaAnDy8P8HAQ)`July 2324`
