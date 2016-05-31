@@ -18,6 +18,6 @@
 
 ## Game & Concert
 
-[Copa America Schedule](http://www.ca2016.com/matches)
+[Copa America Schedule](http://www.ca2016.com/matches)`June 03 - June 26`
 
-[EURO Schedule](http://www.uefa.com/uefaeuro/season=2016/matches/index.html#md/1)
+[EURO Schedule](http://www.uefa.com/uefaeuro/season=2016/matches/index.html#md/1)`June 10 - July 10`
