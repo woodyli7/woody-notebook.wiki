@@ -18,6 +18,16 @@
 
 [Randolph Market](http://www.randolphstreetmarket.com/randolphstreetmarket/index.html)`June2526, July 3031, Aug2728, Sep2425, Oct2930`
 
+[Pride Parade](http://www.chicagopridecalendar.org/)`June 26`
+
+[Taste of Chicago](http://www.cityofchicago.org/city/en/depts/dca/supp_info/taste_of_chicago.html)`Jul6-10`
+
+[Air & Water Show](http://www.cityofchicago.org/city/en/depts/dca/supp_info/chicago_air_and_watershow.html)`Aug 2021`
+
+[Jazz Festival](http://www.choosechicago.com/things-to-do/chicago-events/chicago-jazz-festival/)`Sep1-4`
+
+[Navy Pier Firework]
+
 ## Game & Concert
 
 [Copa America Schedule](http://www.ca2016.com/matches)`June 03 - June 26`
