@@ -26,7 +26,7 @@
 
 [Jazz Festival](http://www.choosechicago.com/things-to-do/chicago-events/chicago-jazz-festival/)`Sep1-4`
 
-[Navy Pier Firework]
+Navy Pier Firework
 
 ## Game & Concert
 
