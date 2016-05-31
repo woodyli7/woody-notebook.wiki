@@ -16,6 +16,8 @@
 [Millennium park Symphony schedule](http://www.grantparkmusicfestival.com/) & 
 [2016 Season](http://www.grantparkmusicfestival.com/the-music/2016-season) `June15+`
 
+## Game & Concert
+
 [Copa America Schedule](http://www.ca2016.com/matches)
 
-[EURO](http://www.uefa.com/uefaeuro/season=2016/matches/index.html#md/1)
+[EURO Schedule](http://www.uefa.com/uefaeuro/season=2016/matches/index.html#md/1)
