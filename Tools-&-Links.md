@@ -25,7 +25,9 @@
 
 [Greensock](http://greensock.com/)
 
-[Snapsvg.io](http://snapsvg.io/)
+[Snap.svg](http://snapsvg.io/)
+
+[Velocity.js](http://julian.com/research/velocity/)
 
 ####SVG动画工具
 [SVGOMG](https://jakearchibald.github.io/svgomg/)
@@ -33,5 +35,4 @@
 [SVG-Optimiser](http://petercollingridge.appspot.com/svg-optimiser)
 
 [创建动画Sprites](http://zerosprites.com/)
-
 
