@@ -11,6 +11,8 @@
   <div class="col-md-6">.col-md-6</div>
 </div>
 ```
+[Bootstrap Documentation](http://getbootstrap.com/css/#grid)
+
 ##容易忘记的语法
 ```
 div:nth-child(2n+1)   
@@ -41,4 +43,3 @@ Clear:left/right/both`footer`
 
 ##参考阅读
 [**CSS Positioning**](http://learn.shayhowe.com/html-css/positioning-content/)
-
