@@ -5,7 +5,7 @@
 * [[Tools & Links]]
 
 **Mstar**
-* [[Links]]
+* [[Mstar Links]]
 
 **LifeStyle**
 * [[Chicago Calendar]]
