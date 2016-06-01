@@ -4,7 +4,6 @@
 * [[Markdown Notes]]
 
 **Design**
-* [[Placeholder]]
 * [Placeholder](www.placeholder.com)
 
 **Mstar**
