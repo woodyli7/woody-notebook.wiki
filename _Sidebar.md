@@ -3,7 +3,7 @@
 * [[Web Animation]]
 * [[Emmet Notes]]
 * [[Markdown Notes]]
-* [[Tools & Links]]
+* [[Tools]]
 
 **DESIGN**
 * [[Design Inspiration]]
