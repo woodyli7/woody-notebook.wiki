@@ -12,6 +12,10 @@
 
 [TheSassWay.com](http://thesassway.com/beginner)`学习SASS`
 
+[自从用了Less 编写css，你比以前更快了](http://www.cnblogs.com/wuya16/p/LessToCss.html)
+
+[less编写css代码 - 笔记与心得](https://segmentfault.com/a/1190000004137275)
+
 ##Web Animation工具
 [Cubic-Bezier](http://cubic-bezier.com/#.17,.67,.83,.67)`调整曲线` [Easing.net](http://easings.net/)`各种Ease曲线`
 
