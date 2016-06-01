@@ -6,9 +6,9 @@ border-radius: 5px
 
 Background Image
 ```
-  background: url(bg.png) no-repeat top center;
-  background-size: cover;/auto 100%;
-  height: 500px;
+background: url(bg.png) no-repeat top center;
+background-size: cover;/auto 100%;
+height: 500px;
 ```
 
 ##难点
