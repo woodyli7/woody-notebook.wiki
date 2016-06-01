@@ -9,7 +9,7 @@
 * [[UI]]
 * [[Visual Design]]
 * [[Data Visualization]]
-* [[Animation]]
+* [[Web Animation]]
 * [[Portfolio]]
 * [[Something Cool]]
 
