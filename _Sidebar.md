@@ -6,6 +6,7 @@
 * [[Tools]]
 
 **INSPIRATION**
+* [[UI Inspiration]]
 * [[Animation Inspiration]]
 
 **MSTAR**
