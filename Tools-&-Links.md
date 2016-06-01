@@ -19,9 +19,9 @@
 
 [Can I Use](http://caniuse.com/#feat=flexbox)`检查兼容性` [Css Trigger](https://csstriggers.com/)`执行效率`
 
-[Codrops](http://tympanus.net/codrops/)`动画学习`
-
 [Boundce.JS](http://bouncejs.com/)`试验各种效果`
+####API
+[Codrops](http://tympanus.net/codrops/)`动画学习`
 
 [Greensock](http://greensock.com/)
 
@@ -35,4 +35,3 @@
 [SVG-Optimiser](http://petercollingridge.appspot.com/svg-optimiser)
 
 [创建动画Sprites](http://zerosprites.com/)
-
