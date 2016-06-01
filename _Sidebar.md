@@ -1,4 +1,4 @@
-**Technology**
+**TECH**
 * [[HTML & CSS Notes]]
 * [[Emmet Notes]]
 * [[Markdown Notes]]
@@ -8,8 +8,8 @@
 
 *[[Design Inspiration]]
 
-**Mstar**
+**MSTAR**
 * [[Mstar Links]]
 
-**LifeStyle**
+**LIFESTYLE**
 * [[Chicago Calendar]]
