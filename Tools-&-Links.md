@@ -12,11 +12,6 @@
 
 [TheSassWay.com](http://thesassway.com/beginner)`学习SASS`
 
-##ICON
-[Icon finder](https://www.iconfinder.com)
-
-[Noun Project](https://thenounproject.com)
-
 ##Web Animation工具
 [Cubic-Bezier](http://cubic-bezier.com/#.17,.67,.83,.67)`调整曲线` [Easing.net](http://easings.net/)`各种Ease曲线`
 
@@ -38,3 +33,8 @@
 [SVG-Optimiser](http://petercollingridge.appspot.com/svg-optimiser)
 
 [创建动画Sprites](http://zerosprites.com/)
+
+##ICON
+[Icon finder](https://www.iconfinder.com)
+
+[Noun Project](https://thenounproject.com)
