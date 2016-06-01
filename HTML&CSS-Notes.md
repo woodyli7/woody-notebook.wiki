@@ -1,0 +1,31 @@
+##容易忘记的语法
+```
+div:nth-child(2n+1)   
+border-radius: 5px
+```
+
+Background Image
+```
+  background: url(bg.png) no-repeat top center;
+  background-size: cover;/auto 100%;
+  height: 500px;
+```
+
+##难点
+####Inline, Inline-Block & Block
+
+> inline：不接受width&height  
+> block&inline-block： 接受width&height  
+
+####Float vs Inline-block vs Bootstrap Grid
+float:left&right 
+
+Clear:left/right/both`footer`
+
+####Relative vs Absolute
+相对于前一个元素的位置 vs 相对于母元素的位置
+>Absolutely positioned elements are moved in relation to their closest relatively positioned parent element. Should a relatively positioned parent element not exist, the absolutely positioned element will be positioned in relation to the <body> element.
+
+##参考阅读
+[**CSS Positioning**](http://learn.shayhowe.com/html-css/positioning-content/)
+
