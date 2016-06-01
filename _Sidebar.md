@@ -3,9 +3,6 @@
 * [[Emmet Notes]]
 * [[Markdown Notes]]
 
-**Design**
-* [Placeholder](www.placeholder.com)
-
 **Mstar**
 * [[Links]]
 
