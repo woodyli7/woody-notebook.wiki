@@ -10,7 +10,7 @@
 ##HTML &CSS工具
 [Color-hex](http://www.color-hex.com/color-palettes/popular.php)
 
-[学习SASS](http://thesassway.com/beginner)
+[TheSassWay.com](http://thesassway.com/beginner)`学习SASS`
 
 ##ICON
 [Icon finder](https://www.iconfinder.com)
