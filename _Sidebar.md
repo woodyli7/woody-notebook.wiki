@@ -1,5 +1,5 @@
 **Technology**
-* [[HTML&CSS Notes]]
+* [[HTML & CSS Notes]]
 * [[Emmet Notes]]
 * [[Markdown Notes]]
 * [[Tools]]
