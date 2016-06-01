@@ -6,9 +6,11 @@
 * [[Tools]]
 
 **INSPIRATION**
-* [[UI Inspiration]]
-* [[Animation Inspiration]]
-* [[Portfolio Inspiration]]
+* [[UI]]
+* [[Visual Design]]
+* [[Data Visualization]]
+* [[Animation]]
+* [[Portfolio]]
 * [[Something Cool]]
 
 **MSTAR**
