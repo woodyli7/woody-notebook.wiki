@@ -5,8 +5,7 @@
 * [[Tools & Links]]
 
 **DESIGN**
-
-*[[Design Inspiration]]
+* [[Design Inspiration]]
 
 **MSTAR**
 * [[Mstar Links]]
