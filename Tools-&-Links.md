@@ -16,7 +16,7 @@
 [Noun Project](https://thenounproject.com)
 
 ##Web Animation工具
-[Cubic-Bezier](http://cubic-bezier.com/#.17,.67,.83,.67)`调整曲线` [各种Ease曲线](http://easings.net/)
+[Cubic-Bezier](http://cubic-bezier.com/#.17,.67,.83,.67)`调整曲线` [Easing.net](http://easings.net/)`各种Ease曲线`
 
 [Can I Use](http://caniuse.com/#feat=flexbox)`检查兼容性` [Css Trigger](https://csstriggers.com/)`执行效率`
 
