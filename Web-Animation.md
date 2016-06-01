@@ -4,7 +4,7 @@
 
 [animation | CSS-Tricks](https://css-tricks.com/almanac/properties/a/animation/)
 
-[Understanding SVG Coordinate Systems and Transformations (Part 1) — The viewport, <code>viewBox</code>, and <code>preserveAspectRatio</code>](https://sarasoueidan.com/blog/svg-coordinate-systems/)
+[Understanding SVG Coordinate Systems and Transformations](https://sarasoueidan.com/blog/svg-coordinate-systems/)
 
 [Everything You Need to Know About the CSS will-change Property](https://dev.opera.com/articles/css-will-change-property/)
 
