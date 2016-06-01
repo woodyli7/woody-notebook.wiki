@@ -4,6 +4,9 @@
 * [[Markdown Notes]]
 * [[Tools & Links]]
 
+**DESIGN**
+*[[Design Inspiration]]
+
 **Mstar**
 * [[Mstar Links]]
 
