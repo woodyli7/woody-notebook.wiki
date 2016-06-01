@@ -13,6 +13,25 @@
 ```
 [Bootstrap Documentation](http://getbootstrap.com/css/#grid)
 
+
+##引用Google字体和连接CSS
+```
+<!doctype html>
+<html>
+  <head>
+    <link rel="stylesheet" href="https://s3.amazonaws.com/codecademy-content/courses/ltp/css/bootstrap.css">
+    <link href='https://fonts.googleapis.com/css?family=Libre+Baskerville:400,700,400italic' rel='stylesheet' type='text/css'>
+    <link rel="stylesheet" href="style.css">
+  </head>
+```
+```
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Libre Baskerville', sans-serif;
+}
+```
+
 ##容易忘记的语法
 ```
 div:nth-child(2n+1)   
