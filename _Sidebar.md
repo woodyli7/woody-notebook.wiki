@@ -12,4 +12,5 @@
 * [[Mstar Links]]
 
 **LIFESTYLE**
+* [[Skills]]
 * [[Chicago Calendar]]
