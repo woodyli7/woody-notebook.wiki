@@ -11,3 +11,6 @@
 [High Performance Animations - HTML5 Rocks](http://www.html5rocks.com/en/tutorials/speed/high-performance-animations/)
 
 [Understanding CSS Timing Functions – Smashing Magazine](https://www.smashingmagazine.com/2014/04/understanding-css-timing-functions/)
+
+##经典案例
+[Twitter's "fave" animation - CSS Animation](https://cssanimation.rocks/twitter-fave/)
