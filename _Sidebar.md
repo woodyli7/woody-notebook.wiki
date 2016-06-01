@@ -1,6 +1,6 @@
 **TECH**
 * [[HTML & CSS Notes]]
-* [[Web Animation]]
+* [[Web Animation Notes]]
 * [[Emmet Notes]]
 * [[Markdown Notes]]
 * [[Tools]]
