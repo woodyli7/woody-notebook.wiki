@@ -1,3 +1,16 @@
+##BootStrap Grid##
+```
+<div class="row">
+  <div class="col-md-4">.col-md-4</div>
+  <div class="col-md-4">.col-md-4</div>
+  <div class="col-md-4">.col-md-4</div>
+</div>
+
+<div class="row">
+  <div class="col-md-6">.col-md-6</div>
+  <div class="col-md-6">.col-md-6</div>
+</div>
+```
 ##容易忘记的语法
 ```
 div:nth-child(2n+1)   
