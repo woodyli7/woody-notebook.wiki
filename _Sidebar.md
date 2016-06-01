@@ -8,6 +8,8 @@
 **INSPIRATION**
 * [[UI Inspiration]]
 * [[Animation Inspiration]]
+* [[Portfolio Inspiration]]
+* [[Something Cool]]
 
 **MSTAR**
 * [[Mstar Links]]
