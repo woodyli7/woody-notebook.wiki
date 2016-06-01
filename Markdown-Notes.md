@@ -1,3 +1,6 @@
+-----------------
+##[Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
 [Markdown 语法说明 (简体中文版)](http://wowubuntu.com/markdown/#img)
 
 [快速入门](http://wowubuntu.com/markdown/basic.html)
