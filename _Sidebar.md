@@ -2,7 +2,7 @@
 * [[HTML&CSS Notes]]
 * [[Emmet Notes]]
 * [[Markdown Notes]]
-* [[工具集]]
+* [[TOOLS]]
 
 **Mstar**
 * [[Links]]
