@@ -1,11 +1,8 @@
-##疑问
-1. 为什么设置了absolute或float以后，margin：auto失效，block不再页面居中？
-
 ##CSS 排版重要概念
 ####Positioning
-> relative	相对定位，相对于元素的正常位置来进行定位。元素在页面占据位置。可以使用 top right bottom left 移动元素位置。
+> relative	相对定位，相对于元素的正常位置来进行定位。元素在页面占据位置。可以使用 top right bottom left 移动元素位置。不影响自己，但影响子元素的absolute位置。
 
-> absolute	绝对定位，相对于最近一级的 定位不是 static 的父元素来进行定位。元素在页面不占据位置。 可以使用 top right bottom left 移动元素位置。
+> absolute	绝对定位，相对于最近一级的有relative或absolute position的父元素(没有就是body)来进行定位。元素在页面不占据位置。 可以使用 top right bottom left 移动元素位置。
 
 > 当一个元素的 position 值为 absolute 或 fixed 的时候，会发生三件事：
 
