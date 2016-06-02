@@ -1,3 +1,6 @@
+##疑问
+1. 为什么设置了absolute以后，margin：auto失效，block不再页面居中？
+
 ##CSS 排版重要概念
 ####Positioning
 > relative	相对定位，相对于元素的正常位置来进行定位。元素在页面占据位置。可以使用 top right bottom left 移动元素位置。
