@@ -37,8 +37,7 @@ Absolutely positioned elements are moved in relation to their closest relatively
 
 - 水平置中技巧
 > 1. Centering a block-level element
-Define a width, and the element width must be less than that of the parent container
-margin: 0 auto;
+先为该容器设置一个明确宽度，然后将margin的水平值设为auto即可。
 2. Centering inline and inline-block elements
 text-align: center
 
