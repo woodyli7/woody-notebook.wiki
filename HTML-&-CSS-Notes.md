@@ -2,7 +2,8 @@
 ####Positioning
 > relative	相对定位，相对于元素的正常位置来进行定位。元素在页面占据位置。可以使用 top right bottom left 移动元素位置。不影响自己，但影响子元素的absolute位置。
 
-> absolute	绝对定位，相对于最近一级的有relative或absolute position的父元素(没有就是body)来进行定位。元素在页面不占据位置。 可以使用 top right bottom left 移动元素位置。Absolutely positioned elements are moved in relation to their closest relatively positioned parent element. Should a relatively positioned parent element not exist, the absolutely positioned element will be positioned in relation to the element.
+> absolute	绝对定位，相对于最近一级的有relative或absolute position的父元素(没有就是body)来进行定位。元素在页面不占据位置。 可以使用 top right bottom left 移动元素位置。
+Absolutely positioned elements are moved in relation to their closest relatively positioned parent element. Should a relatively positioned parent element not exist, the absolutely positioned element will be positioned in relation to the element.
 
 > 当一个元素的 position 值为 absolute 或 fixed 的时候，会发生三件事：
 
