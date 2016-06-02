@@ -30,15 +30,26 @@ Absolutely positioned elements are moved in relation to their closest relatively
 
 ##CSS技巧
 - 定位技巧
+
 > parent：relative，內部需要定位的元素 absolute，就不會超過邊界。
 
-- 水平置中技巧
-> 1. Centering a block-level element
-先为该容器设置一个明确宽度，然后将margin的水平值设为auto即可。
-2. Centering inline and inline-block elements
+- 水平置中
+
+> 1. text居中
 text-align: center
-3. Absolute或Float之后再动态居中
-left:25%; top:25%;
+2. Black居中
+先为该容器设置一个明确宽度，然后将margin的水平值设为auto即可。
+3. Absolute或Float之后再动态对母元素居中
+Parent：relative; Child：absolute;
+left:25%; 
+
+- 垂直居中
+
+> 1. text居中
+将line-height设置成和block height等高
+2. block居中
+Parent：relative; Child：absolute;
+top:25%; 
 
 - Collapsing Margin
 
@@ -54,6 +65,17 @@ left:25%; top:25%;
  box-sizing: border-box;
 }
 ```
+
+- 图片宽度的自适应
+
+> img {max-width: 100%}
+
+- 改变大小写
+
+> 　p {text-transform: uppercase} 
+p {text-transform: lowercase} 
+p {text-transform: capitalize}
+p {font-variant: small-caps}
 
 ##BootStrap Grid##
 ```
