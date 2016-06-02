@@ -1,3 +1,12 @@
+##CSS 排版重要概念
+- Margin重叠
+
+![Margin Overlap](http://7xuxx1.com1.z0.glb.clouddn.com/16-6-2/12676515.jpg)
+
+- Float
+> 當元素被設定浮動時，會自動變成區塊顯示元素 (display: block) ，這時候我們就可以設定元素的 width 和 height 了。不過要注意一點：當我們把 position 設為 absolute 時，浮動會失效。
+
+
 ##BootStrap Grid##
 ```
 <div class="row">
