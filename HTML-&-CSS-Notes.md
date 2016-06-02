@@ -6,6 +6,18 @@
 - Float
 > 當元素被設定浮動時，會自動變成區塊顯示元素 (display: block) ，這時候我們就可以設定元素的 width 和 height 了。不過要注意一點：當我們把 position 設為 absolute 時，浮動會失效。
 
+- CSS — Reset Style-sheet to `border-box`
+
+```*{ -moz-box-sizing:border-box; box-sizing:border-box; }```
+
+```
+*, *:after, *:before { 
+  -webkit-box-sizing: border-box;
+  /*unnecessary in new webkit browsers */
+  -moz-box-sizing: border-box;
+  /*unnecessary in new Firefox browsers */
+ box-sizing: border-box;
+```
 
 ##BootStrap Grid##
 ```
