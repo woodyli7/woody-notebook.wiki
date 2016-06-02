@@ -2,7 +2,7 @@
 ####Positioning
 > relative	相对定位，相对于元素的正常位置来进行定位。元素在页面占据位置。可以使用 top right bottom left 移动元素位置。不影响自己，但影响子元素的absolute位置。
 
-> absolute	绝对定位，相对于最近一级的有relative或absolute position的父元素(没有就是body)来进行定位。元素在页面不占据位置。 可以使用 top right bottom left 移动元素位置。
+> absolute	绝对定位，相对于最近一级的有relative或absolute position的父元素(没有就是body)来进行定位。元素在页面不占据位置。 可以使用 top right bottom left 移动元素位置。Absolutely positioned elements are moved in relation to their closest relatively positioned parent element. Should a relatively positioned parent element not exist, the absolutely positioned element will be positioned in relation to the element.
 
 > 当一个元素的 position 值为 absolute 或 fixed 的时候，会发生三件事：
 
@@ -28,11 +28,13 @@
 延伸閱讀： [Understanding CSS z-index](https://developer.mozilla.org/en/Understanding_CSS_z-index)
 
 ##CSS技巧
+- Absolute或Float之后再动态居中
+> left:25%; top:25%;
+
 - 定位技巧
-> parent element 下 relative，內部需要定位的元素下 absolute，就不會超過邊界。
+> parent：relative，內部需要定位的元素 absolute，就不會超過邊界。
 
 - 水平置中技巧
-
 > 1. Centering a block-level element
 Define a width, and the element width must be less than that of the parent container
 margin: 0 auto;
@@ -45,8 +47,6 @@ text-align: center
 > 多個 margin 疊在一起，會有 margin 重疊問題（ margin 會合併計算，取最大的。假設第一個 div margin-bottom: 40px，第二個 div margin-top: 20px。則他們的距離會是 40px ，而不是 60px）。
 
 - CSS — Reset Style-sheet to `border-box`
-
-```*{ -moz-box-sizing:border-box; box-sizing:border-box; }```
 
 ```
 *, *:after, *:before { 
@@ -74,7 +74,6 @@ text-align: center
 
 ##引用Google字体和连接CSS
 ```
-<!doctype html>
 <html>
   <head>
     <link rel="stylesheet" href="https://s3.amazonaws.com/codecademy-content/courses/ltp/css/bootstrap.css">
@@ -94,6 +93,7 @@ html, body {
 ```
 div:nth-child(2n+1)   
 border-radius: 5px
+
 font: 16px/18px bold italic sans-serif; /* size/line-height weight style family */
 background: #000 url(image.jpg) no-repeat center top; /* color image repeat x-pos y-pos */
 list-style: disc inside none; /* style position image */
@@ -107,21 +107,6 @@ background: url(bg.png) no-repeat top center;
 background-size: cover;/auto 100%;
 height: 500px;
 ```
-
-##难点
-####Inline, Inline-Block & Block
-
-> inline：不接受width&height  
-> block&inline-block： 接受width&height  
-
-####Float vs Inline-block vs Bootstrap Grid
-float:left&right 
-
-Clear:left/right/both`footer`
-
-####Relative vs Absolute
-相对于前一个元素的位置 vs 相对于母元素的位置
->Absolutely positioned elements are moved in relation to their closest relatively positioned parent element. Should a relatively positioned parent element not exist, the absolutely positioned element will be positioned in relation to the <body> element.
 
 ##参考阅读
 [CSS Positioning](http://learn.shayhowe.com/html-css/positioning-content/)
