@@ -139,6 +139,8 @@ height: 500px;
 
 [CSS使用技巧 - 阮一峰的网络日志](http://www.ruanyifeng.com/blog/2010/03/css_cookbook.html)
 
+[css层的定位position、absolute、relative层叠加的五条叠加法则](http://www.cnblogs.com/joe235/archive/2011/03/03/1970006.html)
+
 ##Woody的试验
 1. 父子层级
 <p data-height="265" data-theme-id="0" data-slug-hash="LZVPVm" data-default-tab="css,result" data-user="woodyli" data-embed-version="2" class="codepen">See the Pen <a href="http://codepen.io/woodyli/pen/LZVPVm/">CSS Learning_#1_ParentChildLayer</a> by woody (<a href="http://codepen.io/woodyli">@woodyli</a>) on <a href="http://codepen.io">CodePen</a>.</p>
