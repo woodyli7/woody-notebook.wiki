@@ -29,9 +29,6 @@ Absolutely positioned elements are moved in relation to their closest relatively
 延伸閱讀： [Understanding CSS z-index](https://developer.mozilla.org/en/Understanding_CSS_z-index)
 
 ##CSS技巧
-- Absolute或Float之后再动态居中
-> left:25%; top:25%;
-
 - 定位技巧
 > parent：relative，內部需要定位的元素 absolute，就不會超過邊界。
 
@@ -40,6 +37,8 @@ Absolutely positioned elements are moved in relation to their closest relatively
 先为该容器设置一个明确宽度，然后将margin的水平值设为auto即可。
 2. Centering inline and inline-block elements
 text-align: center
+3. Absolute或Float之后再动态居中
+left:25%; top:25%;
 
 - Collapsing Margin
 
