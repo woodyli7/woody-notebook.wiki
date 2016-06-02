@@ -120,3 +120,5 @@ Clear:left/right/both`footer`
 [**CSS Positioning**](http://learn.shayhowe.com/html-css/positioning-content/)
 
 [[讀書筆記] CSS 基礎技巧懶人包](http://blog.xdite.net/posts/2012/01/29/css-tricks-summary)
+
+[CSS编写原则 | GeekPlux](http://geekplux.com/2014/02/20/css_written_principles.html)
