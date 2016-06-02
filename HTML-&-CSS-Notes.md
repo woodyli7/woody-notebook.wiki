@@ -134,3 +134,8 @@ Clear:left/right/both`footer`
 [CSS编写原则 | GeekPlux](http://geekplux.com/2014/02/20/css_written_principles.html)
 
 [CSS使用技巧 - 阮一峰的网络日志](http://www.ruanyifeng.com/blog/2010/03/css_cookbook.html)
+
+##Woody的试验
+1. 父子层级
+<p data-height="265" data-theme-id="0" data-slug-hash="LZVPVm" data-default-tab="css,result" data-user="woodyli" data-embed-version="2" class="codepen">See the Pen <a href="http://codepen.io/woodyli/pen/LZVPVm/">CSS Learning_#1_ParentChildLayer</a> by woody (<a href="http://codepen.io/woodyli">@woodyli</a>) on <a href="http://codepen.io">CodePen</a>.</p>
+<script async src="//assets.codepen.io/assets/embed/ei.js"></script>
