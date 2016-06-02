@@ -52,10 +52,9 @@ text-align: center
 ```
 *, *:after, *:before { 
   -webkit-box-sizing: border-box;
-  /*unnecessary in new webkit browsers */
   -moz-box-sizing: border-box;
-  /*unnecessary in new Firefox browsers */
  box-sizing: border-box;
+}
 ```
 
 
