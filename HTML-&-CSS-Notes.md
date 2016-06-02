@@ -28,6 +28,12 @@ Absolutely positioned elements are moved in relation to their closest relatively
 
 延伸閱讀： [Understanding CSS z-index](https://developer.mozilla.org/en/Understanding_CSS_z-index)
 
+####其它
+
+- Collapsing Margin
+
+> 多個 margin 疊在一起，會有 margin 重疊問題（ margin 會合併計算，取最大的。假設第一個 div margin-bottom: 40px，第二個 div margin-top: 20px。則他們的距離會是 40px ，而不是 60px）。
+
 ##CSS技巧
 - 定位技巧
 
@@ -50,11 +56,6 @@ left:25%;
 2. block居中
 Parent：relative; Child：absolute;
 top:25%; 
-
-- Collapsing Margin
-
-![Margin Overlap](http://7xuxx1.com1.z0.glb.clouddn.com/16-6-2/12676515.jpg)
-> 多個 margin 疊在一起，會有 margin 重疊問題（ margin 會合併計算，取最大的。假設第一個 div margin-bottom: 40px，第二個 div margin-top: 20px。則他們的距離會是 40px ，而不是 60px）。
 
 - CSS — Reset Style-sheet to `border-box`
 
