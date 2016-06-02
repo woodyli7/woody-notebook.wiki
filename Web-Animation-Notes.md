@@ -1,4 +1,5 @@
 ##阅读材料
+[Transitions & Animations - Learn to Code Advanced HTML & CSS](http://learn.shayhowe.com/advanced-html-css/transitions-animations/)
 
 [The Simple Intro to SVG Animation](https://davidwalsh.name/svg-animation)
 
