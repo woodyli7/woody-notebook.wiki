@@ -22,9 +22,9 @@ ov:h/ov:s(overflow:scroll)
 cur:p/cur:ha(cursor:pointer)
 ```
 ```
+bxz(box-sizing:border-box)/bxz:cb
 m:a/mt:a(margin-top:auto)
 p/pt(padding-top)
-bxz(box-sizing:border-box)/bxz:cb
 w:a/h (width:auto)
 maw/mah(max-width)/miw/mih
 ```
