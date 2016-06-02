@@ -7,6 +7,8 @@ Renders in the normal flow, then shifted via positioning properties
 > Absolute positioning
 Takes an element out of the normal flow for manual positioning
 
+延伸阅读： [CSS 最核心的几个概念 | GeekPlux](http://geekplux.com/2014/04/25/several_core_concepts_of_css.html)
+
 - Float
 
 > 假如某个div元素B是浮动的，如果B元素上一个元素A也是浮动的，那么B元素会跟随在上一个元素A的后边(如果一行放不下这两个元素，那么B元素会被挤到下一行)；如果B元素上一个元素是标准流中的元素，那么B的相对垂直位置不会改变，也就是说B的顶部总是和上一个元素的底部对齐。
