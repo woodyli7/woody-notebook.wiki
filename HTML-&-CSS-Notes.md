@@ -7,8 +7,16 @@ Renders in the normal flow, then shifted via positioning properties
 > Absolute positioning
 Takes an element out of the normal flow for manual positioning
 
-> 定位技巧
-parent element 下 relative，內部需要定位的元素下 absolute，就不會超過邊界。
+- Float
+
+> 假如某个div元素B是浮动的，如果B元素上一个元素A也是浮动的，那么B元素会跟随在上一个元素A的后边(如果一行放不下这两个元素，那么B元素会被挤到下一行)；如果B元素上一个元素是标准流中的元素，那么B的相对垂直位置不会改变，也就是说B的顶部总是和上一个元素的底部对齐。
+
+> 对于CSS的清除浮动(clear)，一定要牢记：这个规则只能影响使用清除的元素本身，不能影响其他元素。
+
+延伸閱讀： [CSS浮动(float,clear)通俗讲解](http://www.cnblogs.com/iyangyuan/archive/2013/03/27/2983813.html)
+
+- 定位技巧
+> parent element 下 relative，內部需要定位的元素下 absolute，就不會超過邊界。
 
 - 水平置中技巧
 
