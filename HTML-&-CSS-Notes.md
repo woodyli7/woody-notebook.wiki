@@ -1,5 +1,5 @@
 ##疑问
-1. 为什么设置了absolute以后，margin：auto失效，block不再页面居中？
+1. 为什么设置了absolute或float以后，margin：auto失效，block不再页面居中？
 
 ##CSS 排版重要概念
 ####Positioning
