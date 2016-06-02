@@ -6,9 +6,6 @@
 * [[Markdown Notes]]
 * [[Tech Tools]]
 
-**DESIGN**
-* [[Design Tools]]
-
 **INSPIRATION**
 * [[UI]]
 * [[Visual Design]]
@@ -16,6 +13,10 @@
 * [[Web Animation]]
 * [[Portfolio]]
 * [[Something Cool]]
+
+
+**DESIGN**
+* [[Design Tools]]
 
 **MSTAR**
 * [[Mstar Links]]
