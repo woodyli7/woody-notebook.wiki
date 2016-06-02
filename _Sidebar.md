@@ -4,7 +4,10 @@
 * [[Web Animation Notes]]
 * [[Emmet Notes]]
 * [[Markdown Notes]]
-* [[Tools]]
+* [[Tech Tools]]
+
+**DESIGN**
+* [[Design Tools]]
 
 **INSPIRATION**
 * [[UI]]
