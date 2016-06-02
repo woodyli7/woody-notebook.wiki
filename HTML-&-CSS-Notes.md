@@ -1,7 +1,36 @@
 ##CSS 排版重要概念
-- Margin重叠
+- Positioning
+
+> Relative positioning
+Renders in the normal flow, then shifted via positioning properties
+
+> Absolute positioning
+Takes an element out of the normal flow for manual positioning
+
+> 定位技巧
+parent element 下 relative，內部需要定位的元素下 absolute，就不會超過邊界。
+
+- 水平置中技巧
+
+> 1. Centering a block-level element
+Define a width, and the element width must be less than that of the parent container
+margin: 0 auto;
+2. Centering inline and inline-block elements
+text-align: center
+
+
+- Z-index
+
+> 1. No z-index or equal z-index = overlap determined by placement in DOM （後放的疊在先放的上面）
+2. Higher values appear above lower values（ z-index 比較大的在比較上面）
+3. Elements must be positioned for z-index to take effect. Use relative if you're not interested in moving the object （必須先被「定位」，才能使用 z-index)
+
+延伸閱讀： [Understanding CSS z-index](https://developer.mozilla.org/en/Understanding_CSS_z-index)
+
+- Collapsing Margin
 
 ![Margin Overlap](http://7xuxx1.com1.z0.glb.clouddn.com/16-6-2/12676515.jpg)
+> 多個 margin 疊在一起，會有 margin 重疊問題（ margin 會合併計算，取最大的。假設第一個 div margin-bottom: 40px，第二個 div margin-top: 20px。則他們的距離會是 40px ，而不是 60px）。
 
 - Float
 > 當元素被設定浮動時，會自動變成區塊顯示元素 (display: block) ，這時候我們就可以設定元素的 width 和 height 了。不過要注意一點：當我們把 position 設為 absolute 時，浮動會失效。
@@ -18,6 +47,7 @@
   /*unnecessary in new Firefox browsers */
  box-sizing: border-box;
 ```
+
 
 ##BootStrap Grid##
 ```
@@ -57,6 +87,11 @@ html, body {
 ```
 div:nth-child(2n+1)   
 border-radius: 5px
+font: 16px/18px bold italic sans-serif; /* size/line-height weight style family */
+background: #000 url(image.jpg) no-repeat center top; /* color image repeat x-pos y-pos */
+list-style: disc inside none; /* style position image */
+margin or padding: 0 10px 0 10px / 0 10px 0 / 0 10px; /* top right bottom left / top right&left bottom / top&bottom right&left */
+border: 3px solid #ccc; /* width style color */
 ```
 
 Background Image
@@ -83,3 +118,5 @@ Clear:left/right/both`footer`
 
 ##参考阅读
 [**CSS Positioning**](http://learn.shayhowe.com/html-css/positioning-content/)
+
+[[讀書筆記] CSS 基礎技巧懶人包](http://blog.xdite.net/posts/2012/01/29/css-tricks-summary)
