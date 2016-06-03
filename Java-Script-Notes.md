@@ -15,5 +15,9 @@ var varName = data;
 
 ```
 
+- Scope & Var
+
+> The var keyword creates a new variable in the current scope. That means if var is used outside a function, that variable has a global scope. If var is used inside a function, that variable has a local scope.
+
 ##阅读资料
 [Grammar and types - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types#Data_types)
