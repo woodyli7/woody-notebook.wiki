@@ -16,6 +16,7 @@
 
 
 **DESIGN**
+* [[Data Visualization Notes]]
 * [[Design Tools]]
 
 **MSTAR**
