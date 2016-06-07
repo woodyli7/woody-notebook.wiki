@@ -131,14 +131,10 @@ height: 500px;
 ```
 
 ##参考阅读
-[CSS Positioning](http://learn.shayhowe.com/html-css/positioning-content/)
-
-[[讀書筆記] CSS 基礎技巧懶人包](http://blog.xdite.net/posts/2012/01/29/css-tricks-summary)
-
-[CSS编写原则 | GeekPlux](http://geekplux.com/2014/02/20/css_written_principles.html)
-
-[CSS使用技巧 - 阮一峰的网络日志](http://www.ruanyifeng.com/blog/2010/03/css_cookbook.html)
-
+[CSS Positioning](http://learn.shayhowe.com/html-css/positioning-content/)  
+[[讀書筆記] CSS 基礎技巧懶人包](http://blog.xdite.net/posts/2012/01/29/css-tricks-summary)  
+[CSS编写原则 | GeekPlux](http://geekplux.com/2014/02/20/css_written_principles.html)  
+[CSS使用技巧 - 阮一峰的网络日志](http://www.ruanyifeng.com/blog/2010/03/css_cookbook.html)  
 [css层的定位position、absolute、relative层叠加的五条叠加法则](http://www.cnblogs.com/joe235/archive/2011/03/03/1970006.html)
 
 ##Woody的试验
