@@ -131,6 +131,7 @@ height: 500px;
 ```
 
 ##参考阅读
+[The stacking context - Web开发者指南 | MDN](https://developer.mozilla.org/zh-CN/docs/Web/Guide/CSS/Understanding_z_index/The_stacking_context)  
 [CSS Positioning](http://learn.shayhowe.com/html-css/positioning-content/)  
 [[讀書筆記] CSS 基礎技巧懶人包](http://blog.xdite.net/posts/2012/01/29/css-tricks-summary)  
 [CSS编写原则 | GeekPlux](http://geekplux.com/2014/02/20/css_written_principles.html)  
