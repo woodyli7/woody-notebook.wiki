@@ -6,6 +6,7 @@
 
 ##原型&Web工具
 [Bubble.is](https://bubble.is/welcome)
+[Ghost.org](https://ghost.org/)`建站工具, Stephane 推荐, "kinda like wordpress for node.js"`
 
 ##HTML &CSS工具
 [Color-hex](http://www.color-hex.com/color-palettes/popular.php)
