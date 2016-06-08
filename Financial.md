@@ -18,7 +18,8 @@
 
 
 ##Chart
-[PA](https://portfolioanalysis.morningstar.com/portfolioanalysis)
+[PA](https://portfolioanalysis.morningstar.com/portfolioanalysis)  
+[Stocks - Bloomberg](http://www.bloomberg.com/markets/stocks)
 
 #Mstar Tool
 [Morningstar.com](http://www.morningstar.com/)  
