@@ -2,3 +2,6 @@
 [Animation inspiration_#1_Cloud is raining — Medium](https://medium.com/@woodyli/cloud-is-raining-reference-7eb423ad6f69#.z8plz6o2p)
 
 [Animation inspiration_#2 — Medium](https://medium.com/@woodyli/animation-inspiration-2-57489d5eb0a0#.xmga6igxa)
+
+##Collection
+[UI Interactions of the week #28 — Muzli -Design Inspiration](https://medium.muz.li/ui-interactions-of-the-week-28-d17eac9952f5#.40ttmzymv)  
