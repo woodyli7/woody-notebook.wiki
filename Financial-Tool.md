@@ -1,5 +1,5 @@
 ##Investment Management
-[SigFig](https://secure.sigfig.com/f/#/us)`Investment Management`  
+[SigFig](https://secure.sigfig.com/f/#/us)
 [Google Finance](https://www.google.com/finance)
 
 ##News & Research
@@ -14,7 +14,8 @@
 [Morningstar.com](http://www.morningstar.com/)
 
 #Mstar Tool
-[Morningstar.com](http://www.morningstar.com/)  
+[Morningstar.com](http://www.morningstar.com/) 
+[Beta .com](http://beta.morningstar.com/)   
 [Direct Cloud](http://direct.morningstar.com/)  
 [Morningstar Direct Intro Page](http://www.morningstar.com/company/direct)  
 [Mstar Select](http://select.morningstar.com)
