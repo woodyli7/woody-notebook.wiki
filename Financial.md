@@ -20,6 +20,9 @@
 ##Chart
 [PA](https://portfolioanalysis.morningstar.com/portfolioanalysis)  
 [Stocks - Bloomberg](http://www.bloomberg.com/markets/stocks)
+[Google Trends](https://www.google.com/trends/)
+[Bloomberg Graphics](http://www.bloomberg.com/graphics/)
+[MacroTrends](http://www.macrotrends.net)
 
 #Mstar Tool
 [Morningstar.com](http://www.morningstar.com/)  
