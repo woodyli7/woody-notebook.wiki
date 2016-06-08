@@ -6,7 +6,7 @@
 
 ##News & Research
 [Google Finance](https://www.google.com/finance)  
-[The Wall Street Journa](http://www.wsj.com/)  
+[Wall Street Journal](http://www.wsj.com/)  
 [Bloomberg.com](http://www.bloomberg.com/)  
 [Bloomberg View](http://www.bloomberg.com/view/)  
 [Morningstar.com](http://www.morningstar.com/)
