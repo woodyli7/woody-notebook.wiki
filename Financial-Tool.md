@@ -2,7 +2,7 @@
 [SigFig](https://secure.sigfig.com/f/#/us)`Investment Management`  
 [Google Finance](https://www.google.com/finance)
 
-##Financial News & Research
+##News & Research
 [Google Finance](https://www.google.com/finance)  
 [The Wall Street Journa](http://www.wsj.com/)  
 [Bloomberg.com](http://www.bloomberg.com/)  
