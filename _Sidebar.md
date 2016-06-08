@@ -15,13 +15,15 @@
 * [[Something Cool]]
 * [[Financial]]
 
-
 **DESIGN**
 * [[Data Visualization Notes]]
 * [[Design Tools]]
 
 **MSTAR**
 * [[Mstar Links]]
+
+**IDEA**
+* [[Your Personal WIKI]]
 
 **LIFESTYLE**
 * [[Skills]]
