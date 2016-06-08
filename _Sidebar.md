@@ -13,7 +13,7 @@
 * [[Web Animation]]
 * [[Portfolio]]
 * [[Something Cool]]
-* [[Financial Tool]]
+* [[Financial]]
 
 
 **DESIGN**
