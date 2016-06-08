@@ -1,5 +1,5 @@
 ##Investment Management
-[SigFig](https://secure.sigfig.com/f/#/us)
+[SigFig](https://secure.sigfig.com/f/#/us)  
 [Google Finance](https://www.google.com/finance)  
 [Mstar.com Portfolio Manager](https://portfolio.morningstar.com/RtPort/Reg/AllView.aspx?paticipant=beta#598-hidenews)  
 [PA](https://portfolioanalysis.morningstar.com/portfolioanalysis)
