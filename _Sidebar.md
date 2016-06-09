@@ -28,3 +28,4 @@
 **LIFESTYLE**
 * [[Skills]]
 * [[Chicago Calendar]]
+* [[Summer Plan]]
