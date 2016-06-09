@@ -4,4 +4,5 @@
 [Animation inspiration_#2 — Medium](https://medium.com/@woodyli/animation-inspiration-2-57489d5eb0a0#.xmga6igxa)
 
 ##Collection
-[UI Interactions of the week #28 — Muzli -Design Inspiration](https://medium.muz.li/ui-interactions-of-the-week-28-d17eac9952f5#.40ttmzymv)  
+[UI Interactions of the week #28 — Muzli -Design Inspiration](https://medium.muz.li/ui-interactions-of-the-week-28-d17eac9952f5#.40ttmzymv)     
+[PANIC](http://www.panic.lv/en/)   
