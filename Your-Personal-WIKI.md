@@ -1,5 +1,5 @@
 ##Ebook Ref
-[Why you should consider freelancing | Web Design 101, a free ebook from Webflow](http://ebooks.webflow.com/chapter/why-you-should-consider-freelancing)
+[Why you should consider freelancing | Web Design 101, a free ebook from Webflow](http://ebooks.webflow.com/chapter/why-you-should-consider-freelancing)   
 [简书](http://www.jianshu.com/)
 
 ##Wiki Reference
