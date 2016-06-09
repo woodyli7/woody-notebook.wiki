@@ -20,10 +20,8 @@
 [租车公司综述](http://www.uscreditcardguide.com/%E7%A7%9F%E8%BD%A6%E5%85%AC%E5%8F%B8%E7%BB%BC%E8%BF%B0/)
 
 ##租车 Coupon
-```
-Car Rentals and Transportation
+> Car Rentals and Transportation
 Avis.com is offering Up to 25% Off Car Rentals w/ AWD # S951600
 Additional coupon may be used, you may add the code below in the "coupon code" field to stack
 Free One Car Upgrade w/ coupon code UUGA037
 Hertz.com is offering Up to 30% Off Car Rentals w/ CDP Code: 2067876
-```
