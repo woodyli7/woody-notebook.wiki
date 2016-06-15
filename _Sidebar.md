@@ -20,10 +20,12 @@
 * [[Design Tools]]
 
 **MSTAR**
+* [[Markets Design]]
 * [[Mstar Links]]
 
 **IDEA**
 * [[Your Personal WIKI]]
+* [[AI]]
 
 **LIFESTYLE**
 * [[Skills]]
