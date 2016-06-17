@@ -15,3 +15,7 @@
 
 ##经典案例
 [Twitter's "fave" animation - CSS Animation](https://cssanimation.rocks/twitter-fave/)
+
+##牛人
+[Articles – Sara Soueidan – Freelance Front-end Web Developer](https://sarasoueidan.com/articles/)   
+[Lea Verou | Life at the bleeding edge (of web standards)](http://lea.verou.me/)   
