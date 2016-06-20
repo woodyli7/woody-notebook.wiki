@@ -22,6 +22,7 @@
 
 **MSTAR**
 * [[Markets Design]]
+* [[Financial Notes]]
 * [[Mstar Links]]
 
 **IDEA**
