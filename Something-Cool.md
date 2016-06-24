@@ -8,3 +8,4 @@
 [Lex Wilson](http://lexwilson.co.uk/two-faced-type)   
 [Historical Illustration](http://www.shimoni-illustration.com/)   
 [KM05｜KITAMURA MAKURA](http://www.kabu-kitamura.com/colon/en/)   
+[Independence Day: Resurgence | In Theaters Friday](http://www.independencedaymystreet.com/news/all)   
