@@ -10,3 +10,4 @@
 [KM05｜KITAMURA MAKURA](http://www.kabu-kitamura.com/colon/en/)   
 [Independence Day: Resurgence | In Theaters Friday](http://www.independencedaymystreet.com/news/all)    
 [THIS ONE'S FOR EURO 2016](http://thisonesforeuro2016.com/)   
+[Amur tiger](http://amur-tiger.ru/en/about-tigers/)   
