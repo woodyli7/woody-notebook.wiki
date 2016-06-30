@@ -4,4 +4,4 @@
 [Y Charts](https://ycharts.com)   
 
 ##Chart Animation 
-[Item Revealer | Demo 1 | Codrops](http://tympanus.net/Development/ItemRevealer/index.html)   
+[Item Reveal Animations with SVG | Codrops](http://tympanus.net/codrops/2016/06/29/item-reveal-animations-with-svg/?utm_source=designernews)   
