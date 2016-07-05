@@ -26,7 +26,8 @@
 
 [Jazz Festival](http://www.choosechicago.com/things-to-do/chicago-events/chicago-jazz-festival/)`Sep1-4`
 
-Navy Pier Firework
+Navy Pier Firework   
+[MCA – Tuesdays on the Terrace](https://mcachicago.org/Programs/Music/Tuesdays-On-The-Terrace)`周二音乐会`   
 
 ##服务
 [Chicago Loop Dentist | 25 East Dental](http://www.25eastdental.com/) `菇王推荐牙医 Doc Deaver`   
