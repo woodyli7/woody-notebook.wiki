@@ -6,3 +6,4 @@
 ##Collection
 [Bolden](http://bolden.nl/)   
 [Isabel + Helen](http://isabelandhelen.com/)   
+[Life is electric](http://panasonic.jp/battery/charge/life_electric/en/#/top)   
