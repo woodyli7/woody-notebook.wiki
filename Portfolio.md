@@ -8,3 +8,4 @@
 [Isabel + Helen](http://isabelandhelen.com/)   
 [Life is electric](http://panasonic.jp/battery/charge/life_electric/en/#/top)   
 [Lily Branding | Abduzeedo Design Inspiration](http://abduzeedo.com/lily-branding)   
+[VR Sessions](http://www.vr-sessions.com/)   
