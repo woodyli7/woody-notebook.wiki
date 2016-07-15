@@ -9,3 +9,4 @@
 [Life is electric](http://panasonic.jp/battery/charge/life_electric/en/#/top)   
 [Lily Branding | Abduzeedo Design Inspiration](http://abduzeedo.com/lily-branding)   
 [VR Sessions](http://www.vr-sessions.com/)   
+[Introducing Proto.io 6 - Proto.io](https://proto.io/en/new-features/top-10-changes-in-Protoio-6/)   
