@@ -16,6 +16,8 @@
 [I’ve Found A Way To Make People Smile Whilst Making A Living Travelling The World | Bored Panda](http://www.boredpanda.com/transforming-landmarks-with-paper-cut-outs-paperboyo/?utm_source=facebook&utm_medium=link&utm_campaign=BPFacebook)   
 [Future With Bright Lights - YouTube](https://www.youtube.com/watch?time_continue=19&v=MZ1De6hDo90)   
 [fine art emojis turn famous creatives into virtual visionaries](http://www.designboom.com/art/cantor-fine-art-emojis-07-27-2016/)   
+[Father And Son Took The Same Picture For 29 Years, But In The Last Photo Everything Changed.](http://www.lifebuzz.com/same-photo/)   
+[Muzli Design and Inspiration](https://www.facebook.com/usemuzli/posts/1156293524433347)   
 
 ##礼物
 [Etsy :: Your place to buy and sell all things handmade](https://www.etsy.com/shop/MinkyMooCeramics/items)   
