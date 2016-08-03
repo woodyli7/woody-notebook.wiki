@@ -8,3 +8,11 @@
 
 ##Dashboard
 [KPI dashboard software for businesses | Geckoboard](https://www.geckoboard.com/)   
+
+##Good Chart
+[AAPL Advanced Charting - Apple Inc. - Wall Street Journal](http://quotes.wsj.com/AAPL/advanced-chart)   
+[GoldenLayout- a multi-window javascript layout manager for webapps](https://www.golden-layout.com/)   
+[Mstar PA](https://portfolioanalysis.morningstar.com/portfolioanalysis)   
+[Google Finance](https://www.google.com/finance?q=INDEXDJX%3A.DJI%2CINDEXSP%3A.INX%2CINDEXNASDAQ%3A.IXIC&ei=7AOiV4HoB46BmAGXvZ7AAw)   
+[C3.js | D3-based reusable chart library](http://c3js.org/examples.html)   
+[Highstock demos | Highcharts](http://www.highcharts.com/stock/demo)   
