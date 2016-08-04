@@ -10,3 +10,6 @@
 [Lily Branding | Abduzeedo Design Inspiration](http://abduzeedo.com/lily-branding)   
 [VR Sessions](http://www.vr-sessions.com/)   
 [Introducing Proto.io 6 - Proto.io](https://proto.io/en/new-features/top-10-changes-in-Protoio-6/)   
+
+##Articles & Skills
+[Peek Inside a Facebook Design Critique — Facebook Design — Medium](https://medium.com/facebook-design/peek-inside-a-facebook-design-critique-c4833efda26e#.wa998mgl2)   
