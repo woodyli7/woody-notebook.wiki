@@ -14,3 +14,4 @@
 [Twitter's "fave" animation - CSS Animation](https://cssanimation.rocks/twitter-fave/)   
 [Xbox One Review | Polygon](http://www.polygon.com/a/xbox-one-review)   
 [Grosse Lanterne - Festival in the woods](http://www.grosselanterne.com/en/)   
+[PROJECT: DISRUPTION | League of Legends](http://na.leagueoflegends.com/en/featured/skins/project-2016)   
