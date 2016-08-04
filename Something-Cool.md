@@ -20,8 +20,8 @@
 [Muzli Design and Inspiration](https://www.facebook.com/usemuzli/posts/1156293524433347)   
 [Instagram for Win95 on Behance](https://www.behance.net/gallery/41023081/Instagram-for-Win95)  
 [Mix the Play | British Council](https://mixtheplay.britishcouncil.org/)   
+[288 Analogue Clocks Installation – Fubiz Media](http://www.fubiz.net/2016/08/04/288-analogue-clocks-installation/)   
  
-
 ##礼物
 [Etsy :: Your place to buy and sell all things handmade](https://www.etsy.com/shop/MinkyMooCeramics/items)   
 [Bear & Triangle Whiskey Glasses – Crawlspace Studios](https://www.crawlspacestudios.com/collections/rock-glasses/products/bear-made-of-triangles-rock-glasses)   
