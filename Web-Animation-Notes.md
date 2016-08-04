@@ -7,10 +7,6 @@
 [High Performance Animations - HTML5 Rocks](http://www.html5rocks.com/en/tutorials/speed/high-performance-animations/)   
 [Understanding CSS Timing Functions – Smashing Magazine](https://www.smashingmagazine.com/2014/04/understanding-css-timing-functions/)
 
-##经典案例
-[Twitter's "fave" animation - CSS Animation](https://cssanimation.rocks/twitter-fave/)   
-[Xbox One Review | Polygon](http://www.polygon.com/a/xbox-one-review)   
-
 ##Collections
 [Can You Code This UI? — Design, Code and Prototyping](https://stories.uplabs.com/can-you-code-this-ui-4530315290a1#.gjvmbywx8)   
 
