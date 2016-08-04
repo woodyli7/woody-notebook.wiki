@@ -21,4 +21,4 @@ Password: NO
 [Google Finance](https://www.google.com/finance?q=INDEXDJX%3A.DJI%2CINDEXSP%3A.INX%2CINDEXNASDAQ%3A.IXIC&ei=7AOiV4HoB46BmAGXvZ7AAw)   
 [C3.js | D3-based reusable chart library](http://c3js.org/examples.html)   
 [Highstock demos | Highcharts](http://www.highcharts.com/stock/demo)   
-[The Complete History Of The NBA | FiveThirtyEight](http://projects.fivethirtyeight.com/complete-history-of-the-nba/#hornets)   
+[FiveThirtyEight](http://projects.fivethirtyeight.com/complete-history-of-the-nba/#hornets)   
