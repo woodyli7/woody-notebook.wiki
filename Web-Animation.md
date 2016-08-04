@@ -11,3 +11,5 @@
 [MacBook - Apple](https://www.apple.com/macbook/)   
 [iPhone - Why there’s nothing quite like iPhone. - Apple](https://www.apple.com/iphone/why-theres-iphone/)   
 [Music - Apple](https://www.apple.com/music/)   
+[Twitter's "fave" animation - CSS Animation](https://cssanimation.rocks/twitter-fave/)   
+[Xbox One Review | Polygon](http://www.polygon.com/a/xbox-one-review)   
