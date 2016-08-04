@@ -22,3 +22,10 @@ Password: NO
 [C3.js | D3-based reusable chart library](http://c3js.org/examples.html)   
 [Highstock demos | Highcharts](http://www.highcharts.com/stock/demo)   
 [FiveThirtyEight](http://projects.fivethirtyeight.com/complete-history-of-the-nba/#hornets)   
+
+##Technology We Gonna Use
+[Getting Started - vue.js](http://vuejs.org/guide/)   
+[Echo JS - JavaScript News](http://www.echojs.com/)’Tech News’
+[GitHub - deepstreamIO/golden-layout: The ultimate Javascript layout manager](https://github.com/deepstreamIO/golden-layout)   
+[AngularJS — Superheroic JavaScript MVW Framework](https://angularjs.org/)   
+[GoldenLayout- a multi-window javascript layout manager for webapps](https://www.golden-layout.com/)   
