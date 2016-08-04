@@ -8,3 +8,6 @@
 [PANIC](http://www.panic.lv/en/)   
 [PANIC - Dribbble](https://dribbble.com/wearepanic)   
 [CSShake](https://elrumordelaluz.github.io/csshake/)   
+[MacBook - Apple](https://www.apple.com/macbook/)   
+[iPhone - Why there’s nothing quite like iPhone. - Apple](https://www.apple.com/iphone/why-theres-iphone/)   
+[Music - Apple](https://www.apple.com/music/)   
