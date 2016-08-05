@@ -6,6 +6,7 @@
 [Bubble.is](https://bubble.is/welcome)`建站工具, Peter 推荐`  
 [Ghost.org](https://ghost.org/)`建站工具, Stephane 推荐, "kinda like wordpress for node.js”`  
 [Webflow](https://webflow.com/)  
+[Stream | API for building activity streams and news feeds](https://getstream.io/) 
 
 ##HTML &CSS工具
 [Color-hex](http://www.color-hex.com/color-palettes/popular.php)  
