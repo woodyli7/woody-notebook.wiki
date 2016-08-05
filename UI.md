@@ -6,7 +6,7 @@
 [Dominant and Strong Color Inspiration — Muzli -Design Inspiration](https://medium.muz.li/dominant-and-strong-color-inspiration-c3c288a216c5#.3kf9rq213)
 
 ##Collection
-[Olympic History. 2000 Summer Games in Sydney](http://olympic-summer.com/olympic/2000-sydney/#!intro)’Keyboard Interaction'
+[Olympic History. 2000 Summer Games in Sydney](http://olympic-summer.com/olympic/2000-sydney/#!intro) 'Keyboard Interaction'
 
 ##Person
 [Romain Passelande - Dribbble](https://dribbble.com/RomainPSD)
