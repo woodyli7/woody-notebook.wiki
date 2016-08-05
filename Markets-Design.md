@@ -22,6 +22,8 @@ Password: NO
 [C3.js | D3-based reusable chart library](http://c3js.org/examples.html)   
 [Highstock demos | Highcharts](http://www.highcharts.com/stock/demo)   
 [FiveThirtyEight](http://projects.fivethirtyeight.com/complete-history-of-the-nba/#hornets)   
+[RUKI Product Planner](http://tools.useruki.com/planner/#)   
+
 
 ##Technology We Gonna Use
 [Getting Started - vue.js](http://vuejs.org/guide/)   
