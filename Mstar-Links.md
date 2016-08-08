@@ -27,12 +27,10 @@
 
 ## Mstar Link
 
-[Outlook Web Email](https://owa.morningstar.com/owa/auth/logon.aspx?replaceCurrent=1&url=https%3a%2f%2fowa.morningstar.com%2fowa%2f%3fae%3dFolder%26t%3dIPF.Note%26id%3dLgAAAAATGH82vtSISbWqDD5mddYFAQAAfI7YEMCvT6jKMlyrKk44AAAArOciAAAB%26slUsng%3d0%26pg%3d1)
-
-[Helpdesk](http://mshelpdesk.morningstar.com/hsPages/CRMHome.aspx)
-
-[Concur](https://www.concursolutions.com/)
-
-[ADP](https://portal.adp.com/public/index.htm)
+[Outlook Web Email](https://owa.morningstar.com/owa/auth/logon.aspx?replaceCurrent=1&url=https%3a%2f%2fowa.morningstar.com%2fowa%2f%3fae%3dFolder%26t%3dIPF.Note%26id%3dLgAAAAATGH82vtSISbWqDD5mddYFAQAAfI7YEMCvT6jKMlyrKk44AAAArOciAAAB%26slUsng%3d0%26pg%3d1)   
+[Helpdesk](http://mshelpdesk.morningstar.com/hsPages/CRMHome.aspx)   
+[Concur](https://www.concursolutions.com/)   
+[ADP](https://portal.adp.com/public/index.htm)   
+[Design Star Finders 招聘](https://mswiki.morningstar.com/display/SDG/Design+Star+Finders)
 
 ## 
