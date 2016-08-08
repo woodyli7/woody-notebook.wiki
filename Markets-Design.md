@@ -21,6 +21,7 @@
 [Highstock demos | Highcharts](http://www.highcharts.com/stock/demo)   
 [FiveThirtyEight](http://projects.fivethirtyeight.com/complete-history-of-the-nba/#hornets)   
 [RUKI Product Planner](http://tools.useruki.com/planner/#)   
+[2016 Election Forecast | FiveThirtyEight](http://projects.fivethirtyeight.com/2016-election-forecast/)   
 
 
 ##Technology We Gonna Use
