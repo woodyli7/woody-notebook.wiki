@@ -17,3 +17,5 @@
 [PROJECT: DISRUPTION | League of Legends](http://na.leagueoflegends.com/en/featured/skins/project-2016)   
 [Mirror Conf](http://mirrorconf.com/)   
 [Droom je van Tomorrowland?](https://www.lidljuicebox.be/)    
+[Multi-Layout Slideshow | Codrops](http://tympanus.net/codrops/2016/08/10/multi-layout-slideshow/?utm_source=designernews)   
+[Space Advisor](http://www.space-advisor.ca/en/?experience#)     
