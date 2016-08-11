@@ -4,16 +4,14 @@
 [MStar Direct](http://www.morningstar.com/company/direct)   
 [Beta.Morningstar.com](http://beta.morningstar.com/)   
 
-
 ## Product Link
-
 [Morningstar Direct](http://www.morningstar.com/company/direct)`Hellowallet Design`      
 [Jira](https://msjira.morningstar.com/login.jsp?os_destination=%2Fsecure%2FRapidBoard.jspa%3FrapidView%3D1190)   
 [Team Calendar](https://mswiki.morningstar.com/display/M4/Team+Calendar)   
 [Research Software Home - Research Products - Morningstar Wiki](https://mswiki.morningstar.com/display/RP/Research+Software+Home)   
+[Cloud Framework Releases - Mercury - Morningstar Wiki](https://mswiki.morningstar.com/display/M4/Cloud+Framework+Releases)
  
 #### Research Portal
-
 [Design Priority Google Docs](https://docs.google.com/spreadsheets/d/1xo9oYUmOIw7NnwoxCRT888WmzLKbJk8ouR9Fx3JnI_s/edit#gid=0)
 
 [Mstar Select](http://select.morningstar.com/login.aspx?ReturnUrl=%2fhomeoverview.aspx)
