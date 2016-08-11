@@ -13,3 +13,4 @@
 [Briefbox™](http://briefbox.me/)   
 [CSS Winner - Web Design Awards - CSS Award Gallery for Website Design Inspiration](http://www.csswinner.com/)   
 [How Much to Make a Logo](http://howmuchtomakealogo.com/)   
+[Multi-Layout Slideshow | Codrops](http://tympanus.net/codrops/2016/08/10/multi-layout-slideshow/?utm_source=designernews)   
