@@ -1,6 +1,7 @@
 ##素材
 
 [PixelSquid](https://www.pixelsquid.com/)`3D模型素材for PSD`
+[App Icon Template - For Sketch](http://designersstash.com/appicontemplate/?utm_source=designernews)
 
 ##字体
 [Google Fonts](https://fonts.google.com/?utm_source=designernews)
