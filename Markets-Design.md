@@ -5,7 +5,7 @@
 
 ##Competitor
 [Market Q](http://mq.esignal.com/local/marketq/index.jsp)    `Username: fsaleslm   Password: NO`   
-[Eikon Screenshots | Thomson Reuters](http://financial.thomsonreuters.com/en/products/tools-applications/trading-investment-tools/eikon-trading-software/screenshots.html)
+[Eikon | Thomson Reuters](http://financial.thomsonreuters.com/en/products/tools-applications/trading-investment-tools/eikon-trading-software/market-analysis-content-features.html)
   
 
 ##Chart Animation 
