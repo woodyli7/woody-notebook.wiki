@@ -4,6 +4,7 @@
 [App Icon Template - For Sketch](http://designersstash.com/appicontemplate/?utm_source=designernews)
 
 ##字体
+[Typography tools](https://medium.muz.li/typography-tools-d6853d72954d#.nx8iws844)   
 [Google Fonts](https://fonts.google.com/?utm_source=designernews)
 
 ##Color
