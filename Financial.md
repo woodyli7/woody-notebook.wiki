@@ -1,5 +1,5 @@
 ##专题
-Trump vs Clition Design
+[Trump vs Cliton Design](https://github.com/woodyli7/woody-notebook/wiki/Trump-vs-Clition-Design)
 
 ##Investment Management
 [SigFig](https://secure.sigfig.com/f/#/us)  
