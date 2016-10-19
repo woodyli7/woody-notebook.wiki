@@ -9,6 +9,8 @@
 
 ##Collections
 [Can You Code This UI? — Design, Code and Prototyping](https://stories.uplabs.com/can-you-code-this-ui-4530315290a1#.gjvmbywx8)   
+[Inspiration for Letter Effects with anime.js | Codrops](http://tympanus.net/Development/LetterEffects/)   
+
 
 ##牛人
 [Articles – Sara Soueidan – Freelance Front-end Web Developer](https://sarasoueidan.com/articles/)   
