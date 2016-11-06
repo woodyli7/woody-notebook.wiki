@@ -6,3 +6,14 @@ ETF:DODGE
 
 ### Learn Fund
 Mstar investment 101
+
+
+## Don meeting
+OCT19 2016   
+Uniqueness - Performance (Score percentage of Asset)
+1. Widely Hold
+2. Frequent Hold
+3. Seldom Hold
+4. Rarely Hold
+[Image draw by Don](http://7xuxx1.com1.z0.glb.clouddn.com/16-11-7/98763627.jpg)
+
