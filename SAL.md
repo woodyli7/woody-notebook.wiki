@@ -8,6 +8,8 @@ http://sal.morningstar.com/sal-components/portal/
 (username/password: saldemo/saldemo)
 (sample tickers: AAPL (stock), DODGX (oe fund), SPY (etf))
 
+https://mswiki.morningstar.com/display/PDS/Important+SAL+links
+
 ### Learn Fund
 Mstar investment 101
 
