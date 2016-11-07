@@ -3,6 +3,7 @@ Fund:FMAGX
 ETF:DODGE
 
 ### Link
+http://sal.morningstar.com/sal-components/portal/
 
 ### Learn Fund
 Mstar investment 101
@@ -16,4 +17,3 @@ Uniqueness - Performance (Score percentage of Asset)
 3. Seldom Hold
 4. Rarely Hold
 [Image draw by Don](http://7xuxx1.com1.z0.glb.clouddn.com/16-11-7/98763627.jpg)
-
