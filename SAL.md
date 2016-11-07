@@ -3,7 +3,10 @@ Fund:FMAGX
 ETF:DODGE
 
 ### Link
+SAL demo portal
 http://sal.morningstar.com/sal-components/portal/
+(username/password: saldemo/saldemo)
+(sample tickers: AAPL (stock), DODGX (oe fund), SPY (etf))
 
 ### Learn Fund
 Mstar investment 101
