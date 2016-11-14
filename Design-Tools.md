@@ -8,6 +8,7 @@
 [Google Fonts](https://fonts.google.com/?utm_source=designernews)
 
 ##Color
+[Coolors](https://coolors.co/)   
 [ColorDrop](https://colordrop.io/)   
 [uiGradients - Beautiful coloured gradients](http://uigradients.com/#PurpleWhite)    
 
