@@ -5,7 +5,8 @@ ETF:DODGE
 ### Link
 SAL demo portal
 http://sal.morningstar.com/sal-components/portal/
-(username/password: saldemo/spiderman)
+(username/password: saldemo/spiderman)   
+QA:http://sal-web-qa.morningstar.com/   
 (sample tickers: AAPL (stock), DODGX (oe fund), SPY (etf))
 
 https://mswiki.morningstar.com/display/PDS/Important+SAL+links
