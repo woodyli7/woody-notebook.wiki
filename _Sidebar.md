@@ -24,7 +24,6 @@
 * [[Markets Design]]
 * [[Financial Notes]]
 * [[Mstar Links]]
-* [[SAL]]
 
 **IDEA**
 * [[Your Personal WIKI]]
